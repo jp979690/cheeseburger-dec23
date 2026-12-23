@@ -21,3 +21,5 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+# Revision 2026-12-23: rechecked the 160-character cap; wrap-and-wait stays as the classic finish.
